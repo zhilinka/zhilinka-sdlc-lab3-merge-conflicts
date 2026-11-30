@@ -1,3 +1,4 @@
 Shared content for merge practice by zhilinka
 HEADER: Feature header added in lab3/zhilinka-feature-header
+BODY: Feature body content written in lab3/zhilinka-feature-body
 Line three: common ending of the file
