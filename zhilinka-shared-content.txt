@@ -1,3 +1,3 @@
 Shared content for merge practice by zhilinka
-Line two: base text that will be modified in branches
+BODY: Feature body content written in lab3/zhilinka-feature-body
 Line three: common ending of the file
